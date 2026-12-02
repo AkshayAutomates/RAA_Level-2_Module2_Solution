@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>Command RAA_Level-2_Module2_Solution</Text>
+    <Description>Some description for RAA_Level-2_Module2_Solution</Description>
+    <Assembly>RAA_Level_2_Module2_Solution.dll</Assembly>
+    <FullClassName>RAA_Level_2_Module2_Solution.Command</FullClassName>
+    <ClientId>89a9d9ef-518d-4a48-b4ad-6ee187290daa</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>Application RAA_Level-2_Module2_Solution</Name>
+    <Assembly>RAA_Level_2_Module2_Solution.dll</Assembly>
+    <FullClassName>RAA_Level_2_Module2_Solution.App</FullClassName>
+    <ClientId>18272bea-9bbf-4eeb-8917-f0828e39970b</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+</RevitAddIns>
